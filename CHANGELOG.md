@@ -65,3 +65,7 @@
 ## 1.0.5
 
 * ── Add suffexText in inputDecoration 
+
+## 1.0.6
+
+* ── Migrate to new version of Flutter

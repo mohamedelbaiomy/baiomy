@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'nav_kit.dart';
 import 'nav_transition_type.dart';
