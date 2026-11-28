@@ -12,8 +12,8 @@ dependencies:
     sdk: flutter
 
   # New Design
-  material_ui:
-  cupertino_ui:
+  material_ui: ^1.11.1
+  cupertino_ui: ^1.1.7
 
   # Firebase
   firebase_auth: ^6.5.2
