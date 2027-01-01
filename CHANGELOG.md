@@ -69,3 +69,7 @@
 ## 1.0.6
 
 * ── Migrate to new version of Flutter
+
+## 1.0.7
+
+* ── Remove encrypt package
